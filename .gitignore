@@ -1,0 +1,54 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS / Windows ###
+.DS_Store
+Thumbs.db
+
+### Build Artifacts ###
+*.class
+/out/
+target/
+build/
+
+### Logs / Audit ###
+*.log
+logs/
+audit/*.xls
+audit/*.csv
+
+### Other ###
+# Environment / credentials
+*.env
+*.properties
+!src/main/resources/application.properties
+
+# Temporary files
+*.tmp
+*.bak
